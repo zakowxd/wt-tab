@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'ITC Avant Garde Gothic';
+    src: local('ITC Avant Garde Gothic Bold Obl'), local('ITC-Avant-Garde-Gothic-Bold-Obl'),
+        url('ITCAvantGardeStd-BoldObl.woff2') format('woff2'),
+        url('ITCAvantGardeStd-BoldObl.woff') format('woff'),
+        url('ITCAvantGardeStd-BoldObl.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+  }

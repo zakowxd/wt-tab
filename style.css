@@ -1,0 +1,72 @@
+@font-face {
+    font-family: 'ITC Avant Garde Gothic';
+    src: local('ITC Avant Garde Gothic Demi Cn Obl'), local('ITC-Avant-Garde-Gothic-Demi-Cn-Obl'),
+        url('ITCAvantGardeStd-DemiCnObl.woff2') format('woff2'),
+        url('ITCAvantGardeStd-DemiCnObl.woff') format('woff'),
+        url('ITCAvantGardeStd-DemiCnObl.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'ITC Avant Garde Gothic';
+    src: local('ITC Avant Garde Gothic Bold Obl'), local('ITC-Avant-Garde-Gothic-Bold-Obl'),
+        url('ITCAvantGardeStd-BoldObl.woff2') format('woff2'),
+        url('ITCAvantGardeStd-BoldObl.woff') format('woff'),
+        url('ITCAvantGardeStd-BoldObl.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'ITC Avant Garde Gothic', sans-serif;
+}
+html,body{
+    height: 100%;
+}
+main{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 75vh;
+}
+header{
+    width: 100%;
+    height: 15vh;
+    background-color: #B61C1C;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    font-family: 'ITC Avant Garde Gothic', sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+}
+#ikona{
+    width: 13%;
+
+}
+section{
+    color: white;
+    flex: 1 0 20%;
+    background-color: #202322;
+}
+img{
+    width: 100%;
+    height: 100%;
+    padding: 10px 50px;
+}
+footer{
+    width: 100%;
+    height: 10vh;
+    background-color: #202322;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
